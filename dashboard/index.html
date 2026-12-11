@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PeerLens — Token Launch Radar</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="masthead">
+  <div>
+    <h1>PeerLens <span>Token Launch Radar</span></h1>
+    <p class="lede">Pre-token protocols ranked by implied launch value, priced off the
+    launches that already happened — with the model's working, its out-of-sample
+    errors, and a costed farm plan on every row.</p>
+  </div>
+  <div class="snapshot-note" id="snapshot-note"></div>
+</header>
+
+<section class="kpis" id="kpis"></section>
+
+<nav class="tabs" id="tabs">
+  <button data-tab="board" class="active">Board</button>
+  <button data-tab="launched">Already launched</button>
+  <button data-tab="method">Method &amp; validation</button>
+</nav>
+
+<section id="controls" class="controls">
+  <input id="search" type="search" placeholder="Search name or slug">
+  <select id="category"><option value="">All categories</option></select>
+  <select id="chain"><option value="">All ecosystems</option></select>
+  <label class="check"><input id="watchlist-only" type="checkbox"> Watchlist only</label>
+  <select id="sort">
+    <option value="value">Sort: implied value</option>
+    <option value="tvl">Sort: TVL</option>
+    <option value="change">Sort: 7d change</option>
+    <option value="age">Sort: years tracked</option>
+    <option value="multiple">Sort: implied multiple</option>
+    <option value="net">Sort: farm base-case net</option>
+  </select>
+  <span id="showing" class="showing"></span>
+</section>
+
+<main id="view"></main>
+
+<footer class="colophon" id="colophon"></footer>
+
+<script src="../data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
